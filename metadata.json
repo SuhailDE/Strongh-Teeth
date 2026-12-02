@@ -1,0 +1,6 @@
+{
+  "name": "ToothMate — Modern Dental Healthcare",
+  "description": "Experience advanced dental care with modern technology, trusted specialists, and a gentle approach designed around your smile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
